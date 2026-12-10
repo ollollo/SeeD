@@ -1,0 +1,32 @@
+# Python & local environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local overrides (never commit)
+.env
+.env.local
+.env.*.local
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# SEED:ADAPTERS:START
+# Generated harness adapter artifacts (never tracked in project-seed or hydrated repos)
+/.codex/
+/CLAUDE.md
+/.claude/
+/.mcp.json
+/.agents/rules/
+/.agents/mcp.json
+/.dsh/
+# SEED:ADAPTERS:END
